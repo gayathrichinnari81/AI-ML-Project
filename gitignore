@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+.env
+.env.*
+
+venv/
+.venv/
+
+.DS_Store
+Thumbs.db
+
+*.h5
+*.keras
